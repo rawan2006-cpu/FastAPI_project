@@ -14,7 +14,13 @@ https://drive.google.com/file/d/1cVWVFZA5jznn2xynwD_eAJuTkgZ6V5ou/view?usp=shari
 -----------------------------------------------------------------------------------------
 Instructions for opening the project in the [rawan2006-cpu-patch-1] branch:
 1. uv run .\main.py in the terminal after being activated (.venv)
+     - in the fastapi page first login, you should only type for the user to be your email and the password and for the first box to have password as type
+     -  let the other boxes be empty
+     -  scroll up to the authenticate button and type the credentials you provided above and you can leave the others empty
+     -  go to the feed and then execute
+       
 2. uv run streamlit run frontend.py (for the frontend page)
+     - after the first step 
 
 -----------------------------------------------------------------------------------------
 Backend Framework: Built with FastAPI (app/app.py), utilizing asynchronous routes for handling endpoints such as user authentication, file uploads, feed fetching, and post deletions.
