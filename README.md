@@ -11,6 +11,11 @@ https://drive.google.com/file/d/1cVWVFZA5jznn2xynwD_eAJuTkgZ6V5ou/view?usp=shari
 
 ------>Link to the project_overview.io file
 
+----------------------------------------------------------------------------------------
+https://us-east-1.console.aws.amazon.com/vpcconsole/home?region=us-east-1#VpcDetails:VpcId=vpc-058ef5985bcdda940
+
+Link for the aws VPC and you can see the other services attached if you scroll down
+
 -----------------------------------------------------------------------------------------
 Instructions for opening the project in the [rawan2006-cpu-patch-1] branch:
 1. uv run .\main.py in the terminal after being activated (.venv)
